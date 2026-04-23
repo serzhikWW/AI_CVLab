@@ -1,0 +1,11 @@
+# torch/torchvision ставятся ОТДЕЛЬНО с CUDA-индекса, иначе на Windows
+# подтянется CPU-only билд. Пример:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+# Под CUDA 13 — cu130 (может понадобиться --extra-index-url из-за баг в упаковке).
+numpy>=1.23.0
+pandas>=1.5.0
+scikit-learn>=1.2.0
+matplotlib>=3.6.0
+seaborn>=0.12.0
+Pillow>=9.4.0
+tqdm>=4.64.0
